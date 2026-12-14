@@ -1,0 +1,44 @@
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(56, 56, 56);
+    color: rgb(240, 240, 240);
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    background-color:brown;
+}
+
+p, ul, ol, table {
+    max-width: 600px;
+    margin: 0 auto 1em auto;
+    text-align: left;
+}
+
+table {
+    background-color: black;
+    color: rgb(55, 121, 55);
+    width: 60%;
+}
+
+th, td {
+    background-color: rgb(180, 175, 175);
+    border:1.7px solid rgb(38, 163, 0);
+}
+
+a {
+    color: rgb(255, 25, 0);
+}
+
+a:hover {
+    color:green;
+}
+
+img {
+    width: 500px;
+}
+
+img:hover {
+    width: 700px;
+}
